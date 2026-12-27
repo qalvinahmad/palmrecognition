@@ -1,0 +1,32 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Palm Recognition icon"></p>
+<h1 align="center">Palm Recognition</h1>
+<p align="center">Attendance and room entry by palm lines, using an ordinary camera.</p>
+
+<p align="center"><img src="assets/screen-1.png" width="820" alt="Entry screen"></p>
+
+> Measured on synthetic palms only. The results do not apply to real people, and it is not a security product.
+
+## Features
+
+- All processing on the device, in the browser
+- Tilted, dark, blurred or distant palms are refused with guidance
+- Classic Gabor-filter matching, no trained recognition model
+- Consent and a retention period at enrolment
+
+## Screens
+
+<p align="center">
+<img src="assets/screen-2.png" width="410" alt="Enrolment">
+</p>
+
+<p align="center">
+<img src="assets/screen-3.png" width="250" alt="On a phone">
+</p>
+
+## Stack
+
+React, TypeScript, MediaPipe.
+
+## Source
+
+The code is in a private repository.
