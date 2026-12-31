@@ -6,6 +6,8 @@
 
 > Measured on synthetic palms only. The results do not apply to real people, and it is not a security product.
 
+**[Live demo](https://palmrecognition.vercel.app)**
+
 ## Features
 
 - All processing on the device, in the browser
